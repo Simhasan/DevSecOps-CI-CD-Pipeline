@@ -1,0 +1,3 @@
+# Optional custom rules; default detector is already strong.
+title = "gitleaks config"
+# Add allowlists or custom regexes here if needed.

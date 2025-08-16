@@ -1,0 +1,14 @@
+{
+  "name": "devsecops-sample-app",
+  "version": "1.0.0",
+  "description": "Tiny Express app for DevSecOps CI demo",
+  "main": "app.js",
+  "type": "module",
+  "scripts": {
+    "start": "node app.js",
+    "test": "echo \"No tests yet\""
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
